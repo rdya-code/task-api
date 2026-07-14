@@ -48,6 +48,7 @@ content-type: application/json
 <img width="950" height="432" alt="Screenshot 2026-07-14 144009" src="https://github.com/user-attachments/assets/7f01bb4a-3614-4eb0-9325-887ce4d4933d" />
 <img width="895" height="434" alt="Screenshot 2026-07-14 143005" src="https://github.com/user-attachments/assets/2a89fb5b-0e26-4480-80bc-9c097c694003" />
 <img width="944" height="441" alt="Screenshot 2026-07-14 142904" src="https://github.com/user-attachments/assets/d99be9eb-f3bf-4e46-b4f2-d28023093c82" />
+<img width="902" height="283" alt="Screenshot 2026-07-14 144304" src="https://github.com/user-attachments/assets/b47ba76a-e094-426e-a092-148f7c98a5c5" />
 
 
 ## The mortality experiment
