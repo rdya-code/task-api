@@ -45,12 +45,12 @@ content-type: application/json
 
 ## Swagger screenshot
 
-_(paste your screenshot of `/docs` here after you run `Try it out` through the full CRUD cycle)_
+<img width="950" height="432" alt="Screenshot 2026-07-14 144009" src="https://github.com/user-attachments/assets/7f01bb4a-3614-4eb0-9325-887ce4d4933d" />
+<img width="895" height="434" alt="Screenshot 2026-07-14 143005" src="https://github.com/user-attachments/assets/2a89fb5b-0e26-4480-80bc-9c097c694003" />
+<img width="944" height="441" alt="Screenshot 2026-07-14 142904" src="https://github.com/user-attachments/assets/d99be9eb-f3bf-4e46-b4f2-d28023093c82" />
+
 
 ## The mortality experiment
 
-_(after you restart the server and hit `GET /tasks`, write 2 sentences here about what happened and why — this is what Week 3's database lesson is for)_
+After restarting the server, GET /tasks returned only the 3 seed tasks — the task I created earlier was gone. This is because data is stored in memory (a Python list), which resets whenever the program restarts; nothing was saved to disk.
 
-## AI vs me (Stage 7, optional)
-
-_(if you do the bonus stage: paste your own prompt, then list at least 3 concrete differences between your hand-built code and the AI's)_
